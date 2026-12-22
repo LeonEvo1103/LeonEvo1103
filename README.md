@@ -4,7 +4,7 @@ Software QA & AI Agent Reliability Engineer with a background in **Information S
 
 Currently building **[SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom)** — an open-source execution-consistency verification framework for AI agents that checks UI state, tool-call ledgers, and real external side effects in one repeatable run.
 
-📫 **Contact**: [leony301199@gmail.com](mailto:leony301199@gmail.com) · Open to remote **QA / SDET / AI Agent Reliability & Engineering Productivity** roles (Global / APAC).
+📫 **Contact**: [leony301199@gmail.com](mailto:leony301199@gmail.com) · Happy to connect on AI agent reliability, testing infrastructure, and open-source collaboration.
 
 ---
 
