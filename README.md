@@ -4,7 +4,7 @@ Software QA & AI Agent Reliability Engineer with a background in **Information S
 
 Currently building **[SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom)** (execution-consistency E2E verification for AI agents across UI, protocol/MCP, hybrid agent steps, tool ledgers, and external side effects) and **[Siever](https://github.com/LeonEvo1103/siever)** (isolated fault-injection test verification & CI test-quality auditing).
 
-📫 **Contact**: [leony301199@gmail.com](mailto:leony301199@gmail.com) · Happy to connect on AI agent reliability, testing infrastructure, and open-source collaboration.
+📫 **Contact**: [leony301199@gmail.com](mailto:leony301199@gmail.com) · [LinkedIn](https://www.linkedin.com/in/leon-yang-4ba970415) · Happy to connect on AI agent reliability, testing infrastructure, and open-source collaboration.
 
 ---
 
