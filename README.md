@@ -20,7 +20,7 @@ Currently building **[SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom)**
 
 #### Open-Source Contributions
 
-Focused on async cancellation, state & side-effect consistency, cross-platform correctness, CI/test trustworthiness, and runtime reliability across open-source AI agent platforms, CV tooling, and developer tools (**142 landed fixes across 10 repositories**).
+Focused on execution-state integrity, external side-effect consistency, silent data corruption/truncation, cross-platform reliability, and CI/test trustworthiness across open-source AI agent platforms, CV tooling, and developer tools (**142 landed fixes across 10 repositories**).
 
 ##### Merged Upstream Fixes
 
